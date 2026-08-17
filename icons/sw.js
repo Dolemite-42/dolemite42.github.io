@@ -10,7 +10,7 @@ const APP_STATIC_RESOURCES = [
   "./index.html",
   "./app.js",
   "./style.css",
-  "./icons/wheel.svg",
+  "./icons/bishalogo.png",
 ];
 
 // On install, cache the static resources
