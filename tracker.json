@@ -1,0 +1,16 @@
+{
+    "name": "cycle tracker",
+    "short_name": "CT",
+    "description": "A simple cycle tracking application, ya kujua unaweza ku-track cycles zako kwa urahisi.",
+    "start_url": "./",
+    "theme_color": "#eeffee",
+    "background_color": "#eeffee",
+    "display": "standalone",
+    "icons": [
+        {
+            "src": "icons/bishalogo.png",
+            "sizes": "500x500",
+            "type": "image/png"
+        }
+    ]
+}

@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width" />
     <title>Cycle Tracker</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="tracker.json" />
+    <link rel="icon" href="icons/bishalogo.png" />
   </head>
   <body>
     <h1>Period tracker</h1>
@@ -26,6 +28,9 @@
     </form>
     <section id="past-periods"></section>
     <script src="app.js" defer></script>
+    <script>if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("sw.js");
+  }</script>
   </body>
 </html>
 
